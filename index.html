@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Akash Patel — Web & IoT developer portfolio">
+  <title>Akash Patel | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="#home">Akash Patel</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch light or dark theme">
+        <span class="theme-icon" aria-hidden="true">🌙</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <p class="hero-label">Web &amp; IoT Development Student</p>
+      <h1>Hi, I'm <span class="highlight">Akash Patel</span></h1>
+      <p class="hero-text">
+        Studying at KIET Group of Institutions. I build responsive web apps and connected IoT solutions.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+        <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <article class="about-card">
+          <h3>Education</h3>
+          <p>
+            Web &amp; IoT Development at <strong>KIET Group of Institutions</strong>, focusing on
+            front-end craft, APIs, and embedded systems.
+          </p>
+        </article>
+        <article class="about-card">
+          <h3>Skills</h3>
+          <ul class="skill-list">
+            <li>HTML, CSS, JavaScript</li>
+            <li>Responsive &amp; accessible UI</li>
+            <li>NodeMCU / ESP8266</li>
+            <li>REST APIs &amp; Google Sheets</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <h2>Featured Projects</h2>
+      <p class="section-intro">Hands-on work from web interfaces to IoT and API integrations.</p>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-badge">IoT</div>
+          <h3>Smart Energy Management System</h3>
+          <p>
+            Home energy monitor using NodeMCU/ESP8266 with a dashboard built in HTML, CSS, and JavaScript
+            to track usage in real time.
+          </p>
+          <footer class="project-footer">
+            <span class="tag">ESP8266</span>
+            <span class="tag">JavaScript</span>
+            <a class="project-link" href="#">Details</a>
+          </footer>
+        </article>
+
+        <article class="project-card">
+          <div class="project-badge">Web</div>
+          <h3>Tech Review Platform</h3>
+          <p>
+            Interactive product review portal with dynamic filtering so users can sort and compare
+            gadgets quickly.
+          </p>
+          <footer class="project-footer">
+            <span class="tag">HTML/CSS</span>
+            <span class="tag">Filtering</span>
+            <a class="project-link" href="#">Details</a>
+          </footer>
+        </article>
+
+        <article class="project-card">
+          <div class="project-badge">Full Stack</div>
+          <h3>Cherry Tree Café Web App</h3>
+          <p>
+            Restaurant ordering site connected to Google Sheets API for menu updates and order tracking.
+          </p>
+          <footer class="project-footer">
+            <span class="tag">Google Sheets API</span>
+            <span class="tag">Ordering</span>
+            <a class="project-link" href="#">Details</a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contact</h2>
+      <p>Open to internships, collaborations, and project feedback.</p>
+      <div class="contact-actions">
+        <a class="btn btn-primary" href="mailto:akash.patel@example.com">Email Me</a>
+        <a class="btn btn-secondary" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Akash Patel. Built for Advanced CSS3 &amp; Responsive Architecture.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
